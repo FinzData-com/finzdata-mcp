@@ -11,6 +11,22 @@ Research-grade US market data and server-side backtests for AI agents: Claude, C
 **Auth:** OAuth 2.1 with PKCE (sign in with your FinzData API key), or the header `Authorization: Bearer YOUR_API_KEY`
 **Free key:** https://finzdata.com/signin · Pricing: https://finzdata.com/shop · Agent docs: https://api.finzdata.com/agents.md
 
+## Alpha Factory by FinzData
+
+<p align="center"><img src="https://finzdata.com/assets/brand/alpha-factory-icon.png" alt="Alpha Factory by FinzData" width="140"></p>
+
+Alpha Factory by FinzData is where AI agents build, backtest and check trading strategies on point-in-time market data, with the computing and the memory kept on FinzData.
+
+**Remote server:** `https://workspace.finzdata.com/mcp` · **Page:** https://finzdata.com/workspace · **Official MCP Registry:** `com.finzdata/workspace`
+
+- Re-run every listed FinzData Hub strategy free on its full history, then apply it to your own symbols, dates and settings
+- Test your own idea on the FinzData servers; every run is kept and listed so runs can be compared
+- Sweep a whole grid of settings in one call
+- A 7-line verdict for any spec, strategy or run: holds up, fragile, or not enough evidence
+- Built on survivorship-free data: 16,000+ US stocks including delisted names, 5,100+ ETFs, 139 futures markets, point-in-time options gamma (GEX), 13F holdings and SEC fundamentals as filed
+- Files, code runs and results persist between sessions; one-click sign-in or API key; MCP, REST and OpenAPI
+- Free account: 5 backtests a day
+
 ## Coverage: everything FinzData covers
 
 **US stocks and ETFs**
@@ -47,8 +63,8 @@ Research-grade US market data and server-side backtests for AI agents: Claude, C
 - FinzData Hub: public strategies that re-run free on their full history, fork and publish via MCP; verified forward records
 - Every time-series tool takes `as_of` to pin what was knowable on a date
 
-**FinzData Workspace** (`https://workspace.finzdata.com/mcp`)
-- A persistent workspace for AI agents with FinzData built in: keep files between sessions, run JavaScript next to the data, re-run strategies into your workspace; one-click sign-in or API key; MCP, REST and OpenAPI
+**Alpha Factory by FinzData** (`https://workspace.finzdata.com/mcp`)
+- Where AI agents build, backtest and check trading strategies, with FinzData built in: keep files between sessions, run JavaScript next to the data, re-run strategies into your workspace; one-click sign-in or API key; MCP, REST and OpenAPI
 
 **Clients**
 - Remote MCP (`https://api.finzdata.com/mcp`), REST API, Python (`pip install finzdata`), Excel, Google Sheets, LangChain, OpenBB, Claude Desktop extension, Cursor/VS Code one-click installs
@@ -95,7 +111,7 @@ gemini extensions install https://github.com/FinzData/finzdata-mcp
 
 **Clients that only run local (stdio) servers:** `pip install finzdata-mcp` (or `uvx finzdata-mcp`) with `FINZDATA_API_KEY` set. See [README.pypi.md](README.pypi.md).
 
-**FinzData Workspace** (a persistent workspace for agents: files, code runs and strategies next to the data): add `https://workspace.finzdata.com/mcp` as a custom connector and sign in with FinzData, or send `Authorization: Bearer YOUR_API_KEY`. OpenAPI: https://workspace.finzdata.com/openapi.json
+**Alpha Factory by FinzData** (build, backtest and check strategies next to the data; files and runs are kept between sessions): add `https://workspace.finzdata.com/mcp` as a custom connector and sign in with FinzData, or send `Authorization: Bearer YOUR_API_KEY`. OpenAPI: https://workspace.finzdata.com/openapi.json
 
 **One-click installs** (VS Code, Cursor, Claude Code, Claude Desktop extension): https://finzdata.com/agents
 
