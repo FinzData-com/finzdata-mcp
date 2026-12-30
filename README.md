@@ -2,6 +2,11 @@
 
 <p align="center"><img src="https://finzdata.com/assets/brand/finzdata-logo-full-square.png" alt="FinzData" width="180"></p>
 
+<p align="center">
+<a href="https://glama.ai/mcp/servers/FinzData-com/finzdata-mcp"><img src="https://glama.ai/mcp/servers/FinzData-com/finzdata-mcp/badges/score.svg" alt="FinzData MCP server on Glama"></a>
+<a href="https://glama.ai/mcp/connectors/io.github.FinzData/finzdata-mcp"><img src="https://glama.ai/mcp/connectors/io.github.FinzData/finzdata-mcp/badges/score.svg" alt="FinzData MCP connector on Glama"></a>
+</p>
+
 
 <!-- mcp-name: io.github.FinzData/finzdata-mcp -->
 
